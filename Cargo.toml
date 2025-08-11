@@ -3,8 +3,10 @@ name = "pro-oxide-client"
 version = "0.1.0"
 edition = "2024"
 
-[dependencies]
-
 [[bin]]
 name = "proxide"
 path = "src/main.rs"
+
+[dependencies]
+flate2 = { version = "1.1.2", default-features = false, features = ["rust_backend"] }
+tar = { version = "0.4.44", default-features = false }
