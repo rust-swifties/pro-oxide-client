@@ -1,0 +1,10 @@
+[package]
+name = "pro-oxide-client"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[[bin]]
+name = "proxide"
+path = "src/main.rs"
